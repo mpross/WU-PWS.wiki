@@ -1,6 +1,6 @@
 **Details**
 
-WU-PWS is an app that displays the data collected by personal weather station (PWS) which are connected to the Weather Underground network. At its core it only parses the text from the PWS into numerical data points and displays them in a number of ways.
+WU-PWS is an app that displays data collected by personal weather stations (PWS) which are connected to the Weather Underground network. At its core it only parses the text from the PWS webpage into numerical data points and displays them in a number of ways.
 
 List of channels it can display:
 * Temperature
